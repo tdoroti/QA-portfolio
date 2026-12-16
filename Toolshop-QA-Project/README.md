@@ -3,6 +3,12 @@
 ## Project Overview
 An independent software testing portfolio project covering five versions of the Toolshop web application. Testing activities are organized into five simulated Agile sprints.
 
+**Application under test:**
+[Practice Software Testing – Toolshop](https://github.com/testsmith-io/practice-software-testing)
+
+This portfolio contains my independent testing activities
+and documentation, not the original application source code.
+
 ## Project Objectives
 Manual testing, test design, defect reporting, exploratory testing, and regression testing.
 
