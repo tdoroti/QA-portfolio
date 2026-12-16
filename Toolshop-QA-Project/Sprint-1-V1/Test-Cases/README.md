@@ -1,5 +1,8 @@
 # Test Cases
 
+[User Stories](https://github.com/tdoroti/QA-portfolio/tree/main/Toolshop-QA-Project/Sprint-1-V1/Test-Cases/User-Stories)
+
+
 [TQA-7](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Sprint-1-V1/Test-Cases/TQA-7.pdf)
 
 [TQA-8](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Sprint-1-V1/Test-Cases/TQA-8.pdf)
