@@ -1,3 +1,3 @@
 ## Project Documentation
 
-- [Master Test Plan](Toolshop-QA-Project/Project-Documentation/TQA-Master Test Plan.pdf)
+- [Master Test Plan](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Project-Documentation/TQA-Master%20Test%20Plan.pdf)
