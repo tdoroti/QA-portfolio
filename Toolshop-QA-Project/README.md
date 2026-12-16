@@ -22,6 +22,8 @@ Manual testing, test design, defect reporting, exploratory testing, and regressi
 | Postman | API testing|
 | Git | Version control|
 | SQL | Database testing|
+| Swagger UI | API endpoint reference, request/response specifications, and interactive API exploration |
+| Chrome DevTools | Browser inspection, network analysis and investigation |
 
 ## Test Environment
 Local Docker installation of Practice Software Testing.
