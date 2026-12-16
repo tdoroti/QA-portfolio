@@ -29,7 +29,7 @@ Manual testing, test design, defect reporting, exploratory testing, and regressi
 Local Docker installation of Practice Software Testing.
 
 ## Project Documentation
-Project documentation
+[Project documentation](https://github.com/tdoroti/QA-portfolio/tree/main/Toolshop-QA-Project/Project-Documentation)
 
 ## Sprint Overview
 |   Sprint   |   Version   |   Status   |
