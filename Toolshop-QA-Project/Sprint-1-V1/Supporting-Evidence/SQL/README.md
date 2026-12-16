@@ -9,3 +9,7 @@ SQL query executed against the local Toolshop V1 database using phpMyAdmin.
 **SQL techniques used**: SELECT, JOIN, CASE WHEN, column aliases and ORDER BY.
 
 **Execution result**: Query executed successfully, returning 26 records.
+
+[Query](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Sprint-1-V1/Supporting-Evidence/SQL/Product-Category-Verification-Query.png)
+
+[Results](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Sprint-1-V1/Supporting-Evidence/SQL/Product-Category-Verification-Results.pdf)
