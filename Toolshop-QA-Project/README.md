@@ -34,7 +34,7 @@ Project documentation
 ## Sprint Overview
 |   Sprint   |   Version   |   Status   |
 |    :---:   |    :---:    |   :---:    |
-| Sprint 1   | V1          | Completed  |
+| [Sprint 1](https://github.com/tdoroti/QA-portfolio/tree/main/Toolshop-QA-Project/Sprint-1-V1)   | V1          | Completed  |
 | Sprint 2   | V2	         | In Progress|
 | Sprint 3   | V3	         | Planned    |
 | Sprint 4   | V4	         | Planned    |
