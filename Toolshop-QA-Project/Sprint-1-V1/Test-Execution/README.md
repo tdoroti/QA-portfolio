@@ -7,6 +7,6 @@
 
 ## Representative Test Runs
 
-[Failed Test Run](
+[Failed Test Run](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Sprint-1-V1/Test-Execution/TQA-26%20-%20Failed%20Test%20Run.pdf)
 
-[Passed Test Run](
+[Passed Test Run](https://github.com/tdoroti/QA-portfolio/blob/main/Toolshop-QA-Project/Sprint-1-V1/Test-Execution/TQA-11%20-%20Passed%20Test%20Run.pdf)
